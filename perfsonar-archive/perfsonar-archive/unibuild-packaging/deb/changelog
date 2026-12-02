@@ -1,6 +1,8 @@
 perfsonar-archive (5.3.0~a1.0-1) perfsonar-5.3-snapshot; urgency=low
 
   * New upstream version.
+  * Adding optional dependency to openjdk-21 for Debian 13.
+  * Removing dependency to openjdk-11, dropping Debian 11.
 
  -- perfSONAR developers <debian@perfsonar.net>  Fri, 30 May 2025 10:14:04 -0400
 
